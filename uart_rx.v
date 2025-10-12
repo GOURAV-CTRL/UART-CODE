@@ -38,7 +38,7 @@ parameter RX_STATE_STOP		= 2'b10;
 
 reg [1:0] state = RX_STATE_START;
 reg [3:0] sample = 0;
-reg [2:0] index = 0;
+reg [3:0] index = 0;
 reg [7:0] temp = 8'b0;
 
 
